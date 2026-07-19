@@ -5,6 +5,7 @@
 - [Using Cogwork Engine](Using-Cogwork-Engine)
 - [Migration workbench](Migration-Workbench)
 - [Users and permissions](Users-and-Permissions)
+- [Administration and security](Administration-and-Security)
 - [Server packs and profiles](Server-Packs-and-Build-Profiles)
 - [Backups and recovery](Backups-and-Recovery)
 - [Operations and troubleshooting](Operations-and-Troubleshooting)

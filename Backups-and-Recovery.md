@@ -2,7 +2,7 @@
 
 ## Logical backups
 
-Settings → Backup and migration exports pack indexes, synchronized files,
+Administration → System → Data & backups exports pack indexes, synchronized files,
 override layers, generated packages, build manifests, server options, and cached
 Modrinth metadata.
 
@@ -13,6 +13,11 @@ Restore validates archive paths, entry count, expanded size, metadata, and pack
 indexes before importing. Pack-ID collisions are rejected by default. Enable
 overwrite only when intentionally restoring the same installation, and make an
 independent backup first.
+
+Large JAR and ZIP inputs are stored without wasteful recompression. The browser
+may still need time to transfer a large archive; keep the page open until the
+download begins. Retention cleanup never removes active work, Minecraft worlds,
+or the configured minimum number of packages and backups per pack.
 
 ## Complete disaster recovery
 

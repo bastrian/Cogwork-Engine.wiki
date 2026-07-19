@@ -10,6 +10,8 @@ shared hosting without background services or shell access.
 - **[Using Cogwork Engine](Using-Cogwork-Engine)** — packs, mods, jobs, and updates
 - **[Migration workbench](Migration-Workbench)** — compare and apply upgrade targets
 - **[Users and permissions](Users-and-Permissions)** — accounts, ownership, and sharing
+- **[Administration and security](Administration-and-Security)** — system settings,
+  HTTPS, authentication, integrations, maintenance, and updates
 - **[Server packs and build profiles](Server-Packs-and-Build-Profiles)**
 - **[Backups and recovery](Backups-and-Recovery)**
 - **[Operations and troubleshooting](Operations-and-Troubleshooting)**
@@ -18,3 +20,5 @@ shared hosting without background services or shell access.
 The application also contains an offline, searchable help center for everyday
 tasks. This wiki provides the more detailed installation and administration
 documentation.
+
+This documentation describes Cogwork Engine 0.2.x.

@@ -9,6 +9,10 @@
 - Retain application/database backups and separate world backups.
 - Keep PHP, Apache, and the host operating system supported and patched.
 
+Administration → System is divided into Overview, Features, Security,
+Integrations, Maintenance, Data & backups, and Updates. Health diagnostics stay
+on Overview; selecting another area displays only its related controls.
+
 ## Upgrades
 
 Replace application files while preserving the entire `storage/` directory and
@@ -30,6 +34,11 @@ Create a backup first and test major upgrades on a copy when possible.
   overwrite after taking another backup.
 - **Application error:** use the displayed reference identifier to find the
   corresponding full error in the PHP/server log.
+- **Passkey setup asks to sign in again:** confirm the current password in
+  Account Security. Sensitive factor changes require authentication within the
+  previous 15 minutes.
+- **External connection fails:** inspect the Modrinth-specific or general
+  outbound proxy separately and use the corresponding connection test.
 
 ## Security checks
 

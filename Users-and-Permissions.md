@@ -22,9 +22,15 @@ downloads; hiding a button is only a usability feature.
 
 ## Account administration
 
-Administrators can create, disable, re-enable, promote, demote, and reset
-accounts. Transfer owned packs before disabling an owner. Password, role, and
-enabled-state changes invalidate older sessions on their next request.
+Administrators can create, disable, re-enable, promote, demote, and recover
+accounts. They can send a single-use password-reset link or explicitly reset
+all authentication factors. Transfer owned packs before deleting an owner.
+Password, role, enabled-state, and factor-reset changes invalidate older
+sessions.
+
+Deleting an account removes its personal history and replaces retained
+references with a non-identifying Deleted User label. Email addresses are
+required so password recovery can be configured reliably.
 
 Ownership and permission changes are recorded in the audit log. If the final
 administrator account becomes inaccessible, recover a protected database backup

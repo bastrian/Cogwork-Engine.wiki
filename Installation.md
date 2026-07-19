@@ -20,8 +20,9 @@
    `storage/`, `tests/`, and `vendor/` return HTTP 403 or 404.
 5. Open the application URL and follow the installer.
 
-The installer checks the PHP version, extensions, database drivers, and storage
-permissions. It creates an administrator account and locks itself after a
+The installer checks the PHP version, extensions, database drivers, storage
+permissions, and effective HTTPS state. It asks for the administrator password
+twice, creates the first administrator account, and locks itself after a
 successful installation.
 
 ## Database choice
@@ -33,6 +34,15 @@ before running the installer.
 
 Credentials and generated secrets are stored in `storage/config.php`. Never
 make that file downloadable.
+
+## HTTPS and reverse proxies
+
+Set the canonical URL to the public address users visit, such as
+`https://packs.example.com`. If a reverse proxy terminates TLS, add only the IP
+or CIDR of the proxy that directly connects to Cogwork Engine. Do not trust all
+networks or visitor addresses. Password recovery, TOTP enrollment, passkeys,
+and verification links remain unavailable until the effective request is
+trusted HTTPS.
 
 ## Docker test deployment
 
